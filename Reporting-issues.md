@@ -1,5 +1,5 @@
 # Reporting an error in an existing record
-
+Please specify the ID number e.g. 'RBK00089' and the correction.
 
 # Reporting a missing record
 Please specify the following:
